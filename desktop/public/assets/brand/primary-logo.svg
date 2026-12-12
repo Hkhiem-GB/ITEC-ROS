@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200">
+  <defs>
+    <!-- Gradient 1: Trên Đỏ đậm, dưới Đen -->
+    <linearGradient id="grad-red-black" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#B91C1C" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    
+    <!-- Gradient 2: Trên Đen, dưới Đỏ đậm -->
+    <linearGradient id="grad-black-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="100%" stop-color="#B91C1C" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Monogram Icon -->
+  <g transform="translate(50, 40) scale(1.26)">
+    <!-- Chữ I: Đỏ đậm -> Đen -->
+    <path d="M 31 13 H 40 V 31 H 31 V 49 H 40 V 108 H 31 A 9 9 0 0 1 22 99 V 22 A 9 9 0 0 1 31 13 Z" fill="url(#grad-red-black)" />
+    
+    <!-- Chữ R: Đen -> Đỏ đậm -->
+    <path d="M 45 13 H 90 A 9 9 0 0 1 99 22 V 58 A 9 9 0 0 1 90 67 H 45 V 49 H 81 V 31 H 45 Z M 45 72 H 63 V 90 H 99 V 99 A 9 9 0 0 1 90 108 H 45 Z" fill="url(#grad-black-red)" />
+  </g>
+  
+  <!-- Wordmark -->
+  <text x="210" y="112" font-family="&#39;Inter&#39;, &#39;Montserrat&#39;, &#39;Segoe UI&#39;, sans-serif" font-weight="900" font-size="76" letter-spacing="4">
+    <!-- ITEC: Đỏ đậm -> Đen -->
+    <tspan fill="url(#grad-red-black)">ITEC</tspan>
+    <!-- ROS: Đen -> Đỏ đậm -->
+    <tspan fill="url(#grad-black-red)">ROS</tspan>
+  </text>
+  
+  <!-- Tagline -->
+  <text x="215" y="150" font-family="&#39;Inter&#39;, &#39;Segoe UI&#39;, sans-serif" font-weight="600" font-size="19" fill="#6B7280" letter-spacing="6.5">ESPORTS TOURNAMENT SYSTEM</text>
+</svg>
